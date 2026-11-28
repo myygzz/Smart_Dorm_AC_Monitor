@@ -1,7 +1,7 @@
 #pragma once
-#include "interfaces.h"
 
-bool mqttBegin();
-void mqttLoop();
-void mqttPublishEnv(const EnvReading& env);
-void mqttPublishAcState(bool on, int temp, int mode, int fan);
+bool mqtt_init();
+bool mqtt_connect();
+bool mqtt_is_connected();
+void mqtt_loop();
+bool mqtt_publish(const char* topic, const char* payload);
