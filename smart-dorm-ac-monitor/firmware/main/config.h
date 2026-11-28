@@ -1,5 +1,5 @@
 #pragma once
-#include "secret.h"
+#include "secrets.h"
 
 // I2C OLED
 #define PIN_I2C_SDA   21
