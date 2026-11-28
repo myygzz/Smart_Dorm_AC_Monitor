@@ -16,13 +16,13 @@
 #define PIN_IR_RECV   27   // input
 #define PIN_IR_SEND   18   // PWM-capable output
 
-// Wi-Fi / MQTT (fill in P1, not P0)
+// Wi-Fi / MQTT 
 #define WIFI_SSID     ""
 #define WIFI_PASS     ""
 #define MQTT_BROKER   ""
 #define MQTT_PORT     1883
 
-// Test switches — exactly ONE active in P1
+// Test switches
 // #define TEST_SENSORS
 // #define TEST_IR
 // #define TEST_MQTT
