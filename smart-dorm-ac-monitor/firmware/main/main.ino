@@ -1,5 +1,5 @@
 #include "config.h"
-#include "interfaces.h"
+#include "interface.h"
 
 #ifdef TEST_SENSORS
   #include "sensors.h"
