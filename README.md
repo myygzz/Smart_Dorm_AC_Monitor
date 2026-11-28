@@ -1,4 +1,4 @@
-Smart Dorm AC Monitor
+## Smart Dorm AC Monitor
 
 **Status:** Planning / Development
 
