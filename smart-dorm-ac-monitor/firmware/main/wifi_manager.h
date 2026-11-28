@@ -1,4 +1,5 @@
 #pragma once
 
-bool wifiBegin(const char* ssid, const char* pass);
-bool wifiIsConnected();
+bool wifi_init();
+bool wifi_connect();
+bool wifi_is_connected();
