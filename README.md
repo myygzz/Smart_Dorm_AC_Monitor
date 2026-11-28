@@ -1,8 +1,3 @@
-
-# ESP32 Smart Energy Projects
-
-A collection of IoT and smart energy experiments developed while studying Internet of Things Engineering.
-
 ## Project 1: Smart Dorm AC Monitor
 
 **Status:** Planning / Development
